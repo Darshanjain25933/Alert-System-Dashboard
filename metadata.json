@@ -1,0 +1,5 @@
+{
+  "name": "Alerting & Notification Platform",
+  "description": "A lightweight alerting and notification system that allows admins to configure alerts with specific visibility and recurring reminders. Users can view, read, and snooze alerts assigned to them.",
+  "requestFramePermissions": []
+}
